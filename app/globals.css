@@ -18,6 +18,23 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --font-site: var(--font-playfair-display), Georgia, "Times New Roman", serif;
+  /* Keep legacy typography tokens aligned with the site-wide font. */
+  --font-geist-sans: var(--font-playfair-display);
+  --font-geist-mono: var(--font-playfair-display);
+  --font-abhaya-libre: var(--font-playfair-display);
+}
+
+@theme inline {
+  --font-sans: var(--font-site);
+  --font-serif: var(--font-site);
+  --font-mono: var(--font-site);
+}
+
+/* All text uses the approved font, including legacy inline styles, form
+   controls, dialogs and page-specific typography. Keep size/weight unchanged. */
+:where(html, body, body *, body *::before, body *::after) {
+  font-family: var(--font-site) !important;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -30,7 +47,7 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-site);
   min-height: 100vh;
 }
 

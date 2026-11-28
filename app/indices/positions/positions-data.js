@@ -24,7 +24,7 @@ function decodeAddress(address) {
 
 function proofMessage(payload) {
   return [
-    "Oaksoft Capital Management — View Cesto positions",
+    "Sikaffy Capital Management — View Cesto positions",
     "",
     `Website: ${payload.origin}`,
     `Wallet: ${payload.wallet}`,

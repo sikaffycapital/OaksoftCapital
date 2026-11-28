@@ -4,8 +4,8 @@
 import WorkerWallet from "@/components/payments/WorkerWallet";
 
 export const metadata = {
-  title: "Worker wallet (preview) | Oaksoft Payments",
-  description: "Preview of the Oaksoft Payments worker wallet with sample data.",
+  title: "Worker wallet (preview) | Sikaffy Capital Management Payments",
+  description: "Preview of the Sikaffy Capital Management Payments worker wallet with sample data.",
   robots: { index: false, follow: false },
 };
 

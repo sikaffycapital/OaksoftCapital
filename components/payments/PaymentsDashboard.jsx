@@ -21,7 +21,7 @@ function Dialog({ open, title, close, children }) {
   }, [open]);
   return <dialog ref={ref} aria-label={title} onCancel={close} className="pay-dialog w-[min(94vw,620px)] rounded-2xl border border-white/15 bg-[#171d27] p-0 text-white shadow-2xl backdrop:bg-black/70">
     <div className="flex items-start justify-between border-b border-white/10 px-5 py-5 sm:px-7">
-      <div><p className="mb-1 text-[11px] uppercase tracking-[.22em] text-[#b7d687]">Oaksoft · simulated</p><h2 className="text-xl font-semibold">{title}</h2></div>
+      <div><p className="mb-1 text-[11px] uppercase tracking-[.22em] text-[#b7d687]">Sikaffy Capital Management · simulated</p><h2 className="text-xl font-semibold">{title}</h2></div>
       <button type="button" onClick={close} aria-label="Close dialog" className="rounded-full px-3 py-1 text-white/60 hover:bg-white/10 hover:text-white">Close</button>
     </div>
     <div className="px-5 py-6 sm:px-7">{children}</div>
@@ -95,7 +95,7 @@ export default function PaymentsDashboard() {
   const downloadSample = () => {
     const url = URL.createObjectURL(new Blob([csvSample], { type: "text/csv" }));
     const anchor = document.createElement("a");
-    anchor.href = url; anchor.download = "oaksoft-payroll-sample.csv"; anchor.click();
+    anchor.href = url; anchor.download = "sikaffy-capital-management-payroll-sample.csv"; anchor.click();
     URL.revokeObjectURL(url);
   };
   const uploadFile = async (file) => {
@@ -199,7 +199,7 @@ export default function PaymentsDashboard() {
           })}</ul>
         </section>
       </div>
-      <footer className="mt-9 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-5 text-center text-xs text-white/35 sm:flex-row sm:text-left"><span>Oaksoft Capital Management · Demo only. No real funds, identity checks, or wallet actions.</span><Link href="/payments/wallet" className="text-white/50 hover:text-white">Worker view →</Link></footer>
+      <footer className="mt-9 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-5 text-center text-xs text-white/35 sm:flex-row sm:text-left"><span>Sikaffy Capital Management · Demo only. No real funds, identity checks, or wallet actions.</span><Link href="/payments/wallet" className="text-white/50 hover:text-white">Worker view →</Link></footer>
     </div>
 
     <Dialog open={dialog === "run"} title="Prepare payroll" close={() => setDialog("")}>

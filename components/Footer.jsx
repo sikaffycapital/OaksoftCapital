@@ -58,7 +58,7 @@ export default function Footer() {
             fontStyle: 'normal',
           }}
         >
-          Copyright © 2025 Oaksoft Digital Fund. All rights reserved
+          Copyright © 2025 Sikaffy Capital Management. All rights reserved
         </span>
       </div>
 

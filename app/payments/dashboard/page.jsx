@@ -4,8 +4,8 @@
 import PaymentsDashboard from "@/components/payments/PaymentsDashboard";
 
 export const metadata = {
-  title: "Employer dashboard (preview) | Oaksoft Payments",
-  description: "Preview of the Oaksoft Payments employer dashboard with sample data.",
+  title: "Employer dashboard (preview) | Sikaffy Capital Management Payments",
+  description: "Preview of the Sikaffy Capital Management Payments employer dashboard with sample data.",
   robots: { index: false, follow: false },
 };
 

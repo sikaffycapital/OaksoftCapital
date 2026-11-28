@@ -175,7 +175,7 @@ export default function CestoPositions({ configured }) {
       <section className={styles.content} aria-labelledby="positions-title">
         <div className={styles.introRow}>
           <div>
-            <span className={styles.kicker}>YOUR OAKSOFT VIEW</span>
+            <span className={styles.kicker}>YOUR SIKAFFY CAPITAL MANAGEMENT VIEW</span>
             <h1 className={styles.heading} id="positions-title">Positions</h1>
             <p className={styles.description}>
               Connect the same Solana wallet used for your Cesto investments to view positions and available activity. This connection is for viewing only.
@@ -209,7 +209,7 @@ export default function CestoPositions({ configured }) {
             </div>
           </div>
           <div className={styles.securityNote}>
-            <strong>What the signature means:</strong> it proves wallet ownership for this read request only. It does not authorize a transaction, transfer, or change to your holdings. Oaksoft keeps the proof in memory and it expires after five minutes.
+            <strong>What the signature means:</strong> it proves wallet ownership for this read request only. It does not authorize a transaction, transfer, or change to your holdings. Sikaffy Capital Management keeps the proof in memory and it expires after five minutes.
           </div>
           {error ? <div className={styles.error} role="alert">{error}</div> : null}
           <div className={styles.controlRow}>
@@ -295,7 +295,7 @@ export default function CestoPositions({ configured }) {
                     {snapshot.warnings?.length ? (
                       <>
                         <h3>Position data is incomplete</h3>
-                        <p>One or more position sources could not be read, so Oaksoft can’t confirm whether this wallet has open positions yet. Try again shortly.</p>
+                        <p>One or more position sources could not be read, so Sikaffy Capital Management can’t confirm whether this wallet has open positions yet. Try again shortly.</p>
                         {activeProof ? <button className={styles.secondaryButton} type="button" onClick={refresh} disabled={busy}>Retry position read</button> : null}
                       </>
                     ) : (
