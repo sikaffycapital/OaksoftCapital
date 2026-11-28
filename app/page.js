@@ -33,17 +33,14 @@ export default function Home() {
               marginBottom: "0",
             }}
           >
-            We are an institutional investment firm specializing in portfolio
-            management and venture investing, with an exclusive focus on
-            blockchain technology. The fund emphasizes the highest standards of
-            security for investor assets, providing our clients with a
-            streamlined solution to access blockchain opportunities, without the
-            complexities of trading or safeguarding coins. We craft winning
-            portfolios using Quantitative investing strategies & cutting edge
-            research models. Moreover, we target venture-stage investments
-            between $25k – $100K (equity + tokens) and bring differentiated
-            value to cap tables – experience, relationships and resources to
-            help them find product-market fit
+            We are a boutique investment firm that deploys a quantitative portable
+            alpha strategy: core long exposure to Bitcoin and Ethereum, paired
+            with market-neutral strategies that seek returns independent of
+            market direction. We use options to help manage downside risk and
+            create opportunities for asymmetric upside. Moreover, we target
+            venture-stage investments between $25k – $75K (equity + tokens) and
+            bring differentiated value to cap tables – experience, relationships
+            and resources to help them find product-market fit.
           </p>
         </div>
       </div>
