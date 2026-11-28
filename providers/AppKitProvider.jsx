@@ -24,7 +24,7 @@ const metadata =
   typeof window === "undefined"
     ? undefined
     : {
-        name: "Oaksoft Capital Management",
+        name: "Sikaffy Capital Management",
         description: "Blockchain portfolio management and venture investing",
         url: window.location.origin,
         icons: ["https://avatars.githubusercontent.com/u/179229932"],
@@ -42,6 +42,9 @@ const modal = createAppKit({
   networks,
   defaultNetwork: networks[0],
   metadata,
+  themeVariables: {
+    "--w3m-font-family": "var(--font-site)",
+  },
   features: {
     analytics: true, // Optional - defaults to Cloud configuration
   },

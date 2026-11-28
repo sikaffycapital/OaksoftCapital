@@ -19,7 +19,7 @@ export default function Home() {
             lineHeight: "normal",
           }}
         >
-          Oaksoft Capital Fund
+          Sikaffy Capital Management
         </h1>
 
         {/* Paragraph block: centered on mobile/tablet, left on desktop */}

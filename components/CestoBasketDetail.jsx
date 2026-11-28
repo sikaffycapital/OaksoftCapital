@@ -166,7 +166,7 @@ export default function CestoBasketDetail({ product, live, publishableConfigured
 
         <header className={styles.hero}>
           <div className={styles.heroCopy}>
-            <span className={styles.kicker}>OAKSOFT CAPITAL MANAGEMENT / THEMATIC BASKET</span>
+            <span className={styles.kicker}>SIKAFFY CAPITAL MANAGEMENT / THEMATIC BASKET</span>
             <h1 className={styles.title}>{product?.name || "Basket details"}</h1>
             <p className={styles.description}>{product?.description || "Explore the basket’s published construction and source notes."}</p>
             <div className={styles.heroMeta}>
@@ -322,7 +322,7 @@ export default function CestoBasketDetail({ product, live, publishableConfigured
                   {sdkError ? <p className={styles.notice} role="alert">{sdkError}</p> : null}
                   {successEvent ? <div className={styles.eventNotice} role="status">Cesto confirmed an investment event{successEvent.status ? `: ${String(successEvent.status)}` : "."}<br /><Link className={styles.positionsLink} href="/indices/positions">View Positions</Link></div> : null}
                   {scheduledEvent ? <p className={styles.eventNotice} role="status">Cesto reported a scheduled investment{scheduledEvent.scheduledFor ? ` for ${String(scheduledEvent.scheduledFor)}` : "."} No completion is inferred.</p> : null}
-                  <p className={styles.smallPrint}>Cesto handles the investment flow. Oaksoft does not custody your assets.</p>
+                  <p className={styles.smallPrint}>Cesto handles the investment flow. Sikaffy Capital Management does not custody your assets.</p>
                 </>
               )}
             </div>

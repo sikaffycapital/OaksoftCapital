@@ -181,7 +181,7 @@ export default function RequestAccessForm() {
         <p className="text-white text-[16px] leading-[26px]">
           Thanks, {values.name.trim().split(" ")[0]}. We&apos;ll reach out at{" "}
           <span className="text-[#95E100]">{values.email.trim()}</span> about
-          the pilot.
+          your product demo request.
         </p>
       </div>
     );
@@ -231,14 +231,14 @@ export default function RequestAccessForm() {
 
       <div className="md:col-span-2 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <p className="text-white/50 text-[13px] leading-[20px] md:max-w-[60%]">
-          We only use this to contact you about the Oaksoft Payments pilot.
+          We only use this to contact you about your Sikaffy Capital Management Payments demo request.
         </p>
         <button
           type="submit"
           disabled={status === "submitting"}
           className="inline-flex w-full md:w-auto justify-center items-center rounded-[8px] bg-[#95E100] text-black font-semibold px-[41px] py-[16px] transition-opacity hover:opacity-90 disabled:opacity-60 cursor-pointer disabled:cursor-wait"
         >
-          {status === "submitting" ? "Sending…" : "Request access"}
+          {status === "submitting" ? "Sending…" : "Request a demo"}
         </button>
       </div>
 

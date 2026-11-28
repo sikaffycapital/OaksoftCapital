@@ -11,7 +11,7 @@ export default async function Indices() {
       <div className={styles.inner}>
         <div className={styles.eyebrow}>
           <span className={styles.eyebrowRule} />
-          OAKSOFT CAPITAL MANAGEMENT
+          SIKAFFY CAPITAL MANAGEMENT
           <span className={styles.eyebrowDivider} />
           INVESTMENT THEMES
         </div>

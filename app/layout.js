@@ -1,5 +1,5 @@
 // app/layout.jsx
-import { Geist, Geist_Mono, Abhaya_Libre } from "next/font/google";
+import { Playfair_Display } from "next/font/google";
 import "./globals.css";
 import "@relayprotocol/relay-kit-ui/styles.css";
 
@@ -9,19 +9,15 @@ import AppKitProvider from "../providers/AppKitProvider";
 import Footer from "../components/Footer";
 import { headers } from "next/headers";
 
-const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const playfair = Playfair_Display({
+  variable: "--font-playfair-display",
   subsets: ["latin"],
-});
-const abhayaLibre = Abhaya_Libre({
-  variable: "--font-abhaya-libre",
-  subsets: ["latin"],
-  weight: ["800"],
+  style: ["normal", "italic"],
+  display: "swap",
 });
 
 export const metadata = {
-  title: "OakSoft DeFi",
+  title: "Sikaffy Capital Management",
   description: "Decentralized Finance Platform",
 };
 
@@ -30,9 +26,9 @@ export default async function RootLayout({ children }) {
   const cookies = headersList.get("cookie");
 
   return (
-    <html lang="en">
+    <html lang="en" className={playfair.variable}>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${abhayaLibre.variable} antialiased`}
+        className="antialiased"
         suppressHydrationWarning={true}
       >
         <AppKitProvider cookies={cookies}>
@@ -40,14 +36,7 @@ export default async function RootLayout({ children }) {
             fallback={
               <nav className="bg-white dark:bg-gray-900 shadow-sm relative">
                 <div className="w-full">
-                  <div className="flex justify-between h-16">
-                    <div className="flex items-center">
-                      {/* Skeleton Logo */}
-                      <div className="flex-shrink-0 flex items-center">
-                        <div className="hidden md:block w-64 h-8 bg-gray-200 dark:bg-gray-700 rounded animate-pulse ml-11 mt-8"></div>
-                        <div className="md:hidden w-44 h-6 bg-gray-200 dark:bg-gray-700 rounded animate-pulse ml-6 mt-6"></div>
-                      </div>
-                    </div>
+                  <div className="flex justify-end h-16">
                     <div className="flex items-center">
                       {/* Skeleton Menu Button */}
                       <div className="w-6 h-4 bg-gray-200 dark:bg-gray-700 rounded mr-11 mt-8 hidden md:block"></div>
