@@ -1,27 +1,17 @@
 .strategiesPage {
-  --strategy-surface: #151a23;
   --strategy-card: rgba(26, 31, 46, 0.5);
   --strategy-serif: var(--font-site);
   --strategy-sans: var(--font-site);
   position: relative;
   width: 100%;
   min-height: 100dvh;
-  background: var(--strategy-surface);
+  background: transparent;
   color: #f5f3f0;
   isolation: isolate;
   font-family: var(--strategy-sans);
 }
 
-/* Keep the shared shell intact everywhere else; this page is its own canvas. */
-:global(body):has(.strategiesPage) {
-  min-height: 100dvh;
-  background: #151a23 !important;
-}
-
-:global(body):has(.strategiesPage)::before {
-  display: none;
-}
-
+/* Keep route-specific navigation without hiding the shared tower background. */
 :global(body):has(.strategiesPage) nav:not([aria-label="Main navigation"]) {
   display: none;
 }
