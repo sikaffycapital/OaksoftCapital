@@ -9,11 +9,11 @@ export default function Home() {
       <div className="w-full max-w-[800px] mx-auto px-[30px] md:px-[100px] lg:px-0">
         {/* Title: centered on mobile/tablet, left on desktop */}
         <h1
-          className="w-full text-center lg:text-left text-[30px] md:text-[50px] mb-[21px] md:mb-[80px]"
+          className="home-title w-full text-center lg:text-left text-[30px] md:text-[50px] mb-[21px] md:mb-[80px]"
           style={{
             color: "#FFF",
             fontFamily: "var(--font-abhaya-libre), serif",
-            fontWeight: 800,
+            fontWeight: 500,
             fontStyle: "normal",
             lineHeight: "normal",
           }}
@@ -24,10 +24,8 @@ export default function Home() {
         {/* Paragraph block: centered on mobile/tablet, left on desktop */}
         <div className="w-full flex justify-center lg:justify-center">
           <p
-            className="text-white w-full max-w-[625px] text-left"
+            className="home-copy text-white w-full max-w-[625px] text-left"
             style={{
-              fontSize: "16px",
-              lineHeight: "1.7",
               fontWeight: 400,
               marginBottom: "0",
             }}

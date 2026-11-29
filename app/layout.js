@@ -1,5 +1,5 @@
 // app/layout.jsx
-import { Playfair_Display } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import "@relayprotocol/relay-kit-ui/styles.css";
 
@@ -16,6 +16,13 @@ const playfair = Playfair_Display({
   display: "swap",
 });
 
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  display: "swap",
+});
+
 export const metadata = {
   title: "Sikaffy Capital Management",
   description: "Decentralized Finance Platform",
@@ -26,7 +33,7 @@ export default async function RootLayout({ children }) {
   const cookies = headersList.get("cookie");
 
   return (
-    <html lang="en" className={playfair.variable}>
+    <html lang="en" className={`${playfair.variable} ${inter.variable}`}>
       <body
         className="antialiased"
         suppressHydrationWarning={true}
