@@ -11,13 +11,13 @@ export default function About() {
         }}
       >
         <h1
-          className="text-white text-center align-middle uppercase"
+          className="about-title text-white text-center align-middle uppercase"
           style={{
             fontFamily: "var(--font-abhaya-libre), serif",
-            fontWeight: 800,
-            fontSize: "48px",
+            fontWeight: 500,
+            fontSize: "46px",
             lineHeight: "76.8px",
-            letterSpacing: "11px",
+            letterSpacing: "0.16em",
           }}
         >
           ABOUT
@@ -28,10 +28,8 @@ export default function About() {
         <div className="w-full py-8" style={{ background: "transparent", paddingTop: "70px" }}>
           <div className="max-w-[800px] mx-auto px-[30px] md:px-[100px] lg:px-0">
             <p
-              className="text-white text-left"
+              className="about-copy text-white text-left"
               style={{
-                fontSize: "16px",
-                lineHeight: "1.7",
                 fontWeight: 400,
                 marginBottom: "0",
               }}
@@ -39,10 +37,8 @@ export default function About() {
               Crypto is revolutionizing technology, markets, and business models by enabling programmable blockchains to become the backbone of financial systems, government and data integrity. Every asset class will eventually be digitized, and crypto is the game-changer driving this transformation. 
             </p>
             <p
-              className="text-white text-left"
+              className="about-copy text-white text-left"
               style={{
-                fontSize: "16px",
-                lineHeight: "1.7",
                 fontWeight: 400,
                 marginBottom: "0",
               }}
@@ -55,10 +51,8 @@ export default function About() {
         <div className="w-full py-8" style={{ background: "transparent" }}>
           <div className="max-w-[800px] mx-auto px-[30px] md:px-[100px] lg:px-0">
             <p
-              className="text-white text-left"
+              className="about-copy text-white text-left"
               style={{
-                fontSize: "16px",
-                lineHeight: "1.7",
                 fontWeight: 400,
                 marginBottom: "0",
               }}
@@ -66,10 +60,8 @@ export default function About() {
               We are a diverse team of venture investors, traders, software engineers, data scientists, operators, and risk managers committed to building this globally connected industry.             We consider it essential to assist in managing and securing digital assets, using quantitative frameworks to optimize portfolio performance, while mitigating risks like volatility and asset security.
             </p>
                         <p
-              className="text-white text-left"
+              className="about-copy text-white text-left"
               style={{
-                fontSize: "16px",
-                lineHeight: "1.7",
                 fontWeight: 400,
                 marginBottom: "0",
               }}

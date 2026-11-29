@@ -18,23 +18,40 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --font-site: var(--font-playfair-display), Georgia, "Times New Roman", serif;
-  /* Keep legacy typography tokens aligned with the site-wide font. */
-  --font-geist-sans: var(--font-playfair-display);
-  --font-geist-mono: var(--font-playfair-display);
+  --font-site: "Helvetica Neue", Helvetica, var(--font-inter), Arial, sans-serif;
+  --font-site-serif: var(--font-playfair-display), Georgia, "Times New Roman", serif;
+  /* Legacy tokens stay aligned with their actual typographic roles. */
+  --font-geist-sans: var(--font-site);
+  --font-geist-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-abhaya-libre: var(--font-playfair-display);
 }
 
 @theme inline {
   --font-sans: var(--font-site);
-  --font-serif: var(--font-site);
-  --font-mono: var(--font-site);
+  --font-serif: var(--font-site-serif);
+  --font-mono: var(--font-geist-mono);
 }
 
-/* All text uses the approved font, including legacy inline styles, form
-   controls, dialogs and page-specific typography. Keep size/weight unchanged. */
+/* Keep legacy inline fonts aligned with the approved heading/body pairing. */
 :where(html, body, body *, body *::before, body *::after) {
   font-family: var(--font-site) !important;
+}
+
+body :is(button, input, select, textarea) {
+  font-family: var(--font-site) !important;
+}
+
+nav,
+nav * {
+  font-family: var(--font-site) !important;
+}
+
+:where(h1, h2, h3, h4, h5, h6, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *) {
+  font-family: var(--font-site-serif) !important;
+}
+
+:where(code, kbd, pre, samp) {
+  font-family: var(--font-geist-mono) !important;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -48,7 +65,38 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-site);
+  font-size: 17px;
+  line-height: 1.75;
   min-height: 100vh;
+}
+
+.home-copy,
+.about-copy {
+  font-size: 17px;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+.home-title,
+.about-title {
+  font-family: var(--font-site-serif) !important;
+}
+
+.about-copy + .about-copy {
+  margin-top: 1em;
+}
+
+@media (max-width: 767px) {
+  body {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .home-copy,
+  .about-copy {
+    font-size: 16px;
+    line-height: 1.78;
+  }
 }
 
 body::before {
