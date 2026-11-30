@@ -57,7 +57,7 @@ export default function About() {
                 marginBottom: "0",
               }}
             >
-              We are a diverse team of venture investors, traders, software engineers, data scientists, operators, and risk managers committed to building this globally connected industry.             We consider it essential to assist in managing and securing digital assets, using quantitative frameworks to optimize portfolio performance, while mitigating risks like volatility and asset security.
+              We are a team of software engineers, data scientists, venture investors, and risk managers committed to building this globally connected industry. We consider it essential to assist in managing and securing digital assets, using quantitative frameworks to optimize portfolio performance, while mitigating risks like volatility and asset security.
             </p>
                         <p
               className="about-copy text-white text-left"
@@ -66,7 +66,7 @@ export default function About() {
                 marginBottom: "0",
               }}
             >
-              Our VC arm partners with the pioneering teams and projects driving this paradigm shift—from their earliest stages through the liquid market journey. We think on a 20 year horizon, focusing our investments on infrastructure start-ups powering the next wave of decentralization. We take an active role as both investors and users, providing strategic support to nascent, low-cap projects that need resources to thrive. 
+              Our VC arm partners with the pioneering teams and projects driving this paradigm shift—from their earliest stages through the liquid market journey. We think on a 20 year horizon, focusing our investments on infrastructure start-ups powering the next wave of decentralization. We take an active role as both investors and users, providing strategic support to nascent, low-cap projects that need resources to thrive. For projects with an established user base, our user acquisition financing offers a non-dilutive alternative: we fund user acquisition and are repaid principal plus fees from the revenue those users generate. Founders keep all residual revenue. 
             </p>
           </div>
         </div>
