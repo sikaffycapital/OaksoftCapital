@@ -24,7 +24,7 @@ export default function Home() {
         {/* Paragraph block: centered on mobile/tablet, left on desktop */}
         <div className="w-full flex justify-center lg:justify-center">
           <p
-            className="home-copy text-white w-full max-w-[625px] text-left"
+            className="home-copy text-white w-full max-w-[42.5em] text-left"
             style={{
               fontWeight: 400,
               marginBottom: "0",
@@ -43,7 +43,8 @@ export default function Home() {
             create opportunities for asymmetric upside. Moreover, we target
             venture-stage investments between $25k – $75K (equity + tokens) and
             bring differentiated value to cap tables – experience, relationships
-            and resources to help them find product-market fit.
+            and resources to help them find{" "}
+            <span className="whitespace-nowrap">product-market fit.</span>
           </p>
         </div>
       </div>
